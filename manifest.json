@@ -1,0 +1,20 @@
+{
+  "name": "Les Vrais Noobs — PRO",
+  "short_name": "Vrais Noobs",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0a10",
+  "theme_color": "#111018",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "type": "image/png",
+      "sizes": "256x256"
+    },
+    {
+      "src": "logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
